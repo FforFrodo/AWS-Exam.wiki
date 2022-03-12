@@ -1,0 +1,34 @@
+## AWS service categories
+
+### 1. Compute
+- Replicates traditional role of local servers for the cloud
+- offers advanced configurations including
+- autoscaling
+- load balancing
+- serverless architectures (for delivering server functionality w/ little footprint)
+
+### 2. Networking
+- Application connectivity
+- access control
+- enhanced remote connections
+
+### 3. Storage
+- Various kinds of storage platforms designed to fit a range of 
+both immediate accessibility and long term back up needs
+
+### 4. Database
+Managed data solutions for use cases requiring multiple data formats:
+- relational,
+- NoSQL,
+- Caching
+
+### 5. Application Management
+- Monitoring
+- Auditing
+- configuring AWS account services
+- running resources
+
+### 6. Security and Identity
+- Services for managing authentication and Authorisation,
+- data and connection encryption,
+- integration with third party authentication management systems
