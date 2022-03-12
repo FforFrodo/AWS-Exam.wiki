@@ -22,13 +22,13 @@ Managed data solutions for use cases requiring multiple data formats:
 - NoSQL,
 - Caching
 
-### 5. Application Management
+### [5. APPLICATION MANAGEMENT](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.5:-Core-AWS-Services:-APPLICATION-MANAGEMENT)
 - Monitoring
 - Auditing
 - configuring AWS account services
 - running resources
 
-### 6. Security and Identity
+### [6. SECURITY AND IDENTITY]
 - Services for managing authentication and Authorisation,
 - data and connection encryption,
 - integration with third party authentication management systems
