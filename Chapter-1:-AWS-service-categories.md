@@ -28,7 +28,7 @@ Managed data solutions for use cases requiring multiple data formats:
 - configuring AWS account services
 - running resources
 
-### [6. SECURITY AND IDENTITY]
+### [6. SECURITY AND IDENTITY](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.6:-Core-AWS-Services:-SECURITY-AND-IDENTITY)
 - Services for managing authentication and Authorisation,
 - data and connection encryption,
 - integration with third party authentication management systems
