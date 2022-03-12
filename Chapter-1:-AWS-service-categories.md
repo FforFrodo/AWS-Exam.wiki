@@ -1,6 +1,6 @@
 ## AWS service categories
 
-### 1. Compute
+### [1. COMPUTE](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.1:-Core-AWS-Services:-COMPUTE)
 - Replicates traditional role of local servers for the cloud
 - offers advanced configurations including
 - autoscaling
