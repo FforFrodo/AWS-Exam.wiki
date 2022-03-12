@@ -12,11 +12,11 @@
 - access control
 - enhanced remote connections
 
-### 3. [STORAGE](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.3:-Core-AWS-Services:-STORAGE)
+### [3. STORAGE](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.3:-Core-AWS-Services:-STORAGE)
 - Various kinds of storage platforms designed to fit a range of 
 both immediate accessibility and long term back up needs
 
-### 4. Database
+### [4. DATABASE](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.4:-Core-AWS-Services:-DATABASE)
 Managed data solutions for use cases requiring multiple data formats:
 - relational,
 - NoSQL,
