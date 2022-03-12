@@ -7,7 +7,7 @@
 - load balancing
 - serverless architectures (for delivering server functionality w/ little footprint)
 
-### 2. Networking
+### [2. Networking](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.2:-Core-AWS-Services:-NETWORKING)
 - Application connectivity
 - access control
 - enhanced remote connections
