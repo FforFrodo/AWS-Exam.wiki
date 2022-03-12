@@ -7,12 +7,12 @@
 - load balancing
 - serverless architectures (for delivering server functionality w/ little footprint)
 
-### [2. Networking](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.2:-Core-AWS-Services:-NETWORKING)
+### [2. NETWORKING](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.2:-Core-AWS-Services:-NETWORKING)
 - Application connectivity
 - access control
 - enhanced remote connections
 
-### 3. Storage
+### 3. [STORAGE](https://github.com/FforFrodo/AWS-Exam/wiki/Chapter-1.3:-Core-AWS-Services:-STORAGE)
 - Various kinds of storage platforms designed to fit a range of 
 both immediate accessibility and long term back up needs
 
